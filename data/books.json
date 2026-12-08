@@ -1125,7 +1125,7 @@
     "cover_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1459040583l/29626830._SY475_.jpg",
     "goodreads_url": "https://www.goodreads.com/review/show/3157954238?utm_medium=api&utm_source=rss",
     "id": "29626830",
-    "isbn": null,
+    "isbn": "9781473513143",
     "rating": 4,
     "read_date": "2020-01-28",
     "readwise_id": 6503231,
@@ -4636,7 +4636,7 @@
   {
     "added_date": "2013-07-07",
     "author": "Anonymous",
-    "cover_url": null,
+    "cover_url": "https://bookwise.com/product/cover/576523309674528882/the-arabian-nights-tales-from-a-thousand-and-one-nights",
     "goodreads_url": "https://www.goodreads.com/book/show/93101",
     "id": "93101",
     "isbn": "9780812972146",
